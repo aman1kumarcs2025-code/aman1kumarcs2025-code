@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Aman Kumar Developer Banner">
+  <img src="github-banner.png" width="100%" alt="Aman Kumar Developer Banner">
 </p>
 
 ---
