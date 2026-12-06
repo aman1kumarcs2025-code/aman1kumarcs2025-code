@@ -1,4 +1,10 @@
 
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Aman Kumar Developer Banner">
+</p>
+
+---
+
 # 👋 Hi, I'm Aman Kumar
 
 ### 💻 CSE Student | Web Developer | Graphic Designer
